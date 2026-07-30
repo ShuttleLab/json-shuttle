@@ -117,6 +117,8 @@ export const messages = {
       navAria: "页脚导航",
       contact: "联系我们",
       otherTools: "ShuttleLab 旗下其他产品",
+      tools: "工具",
+      toolFormat: "JSON 格式化",
     },
     common: {
       appName: "ShuttleLab",
@@ -241,6 +243,8 @@ export const messages = {
       navAria: "Footer navigation",
       contact: "Contact",
       otherTools: "Other tools by ShuttleLab",
+      tools: "Tools",
+      toolFormat: "JSON Formatter",
     },
     common: {
       appName: "ShuttleLab",

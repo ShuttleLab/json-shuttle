@@ -14,10 +14,13 @@ import { messages, type Locale } from "./translations";
 const STORAGE_KEY = "locale";
 
 function getStoredLocale(): Locale {
-  if (typeof window === "undefined") return "zh";
+  // SSR / crawler / first render default = "en" (overseas English audience).
+  if (typeof window === "undefined") return "en";
   const stored = localStorage.getItem(STORAGE_KEY);
   if (stored === "zh" || stored === "en") return stored;
-  return "zh";
+  // No saved preference → Chinese browsers get zh, everyone else keeps en.
+  if (navigator.language?.toLowerCase().startsWith("zh")) return "zh";
+  return "en";
 }
 
 function getNested(
@@ -42,7 +45,7 @@ type I18nContextValue = {
 const I18nContext = createContext<I18nContextValue | null>(null);
 
 export function I18nProvider({ children }: { children: ReactNode }) {
-  const [locale, setLocaleState] = useState<Locale>("zh");
+  const [locale, setLocaleState] = useState<Locale>("en");
   const [mounted, setMounted] = useState(false);
 
   useEffect(() => {

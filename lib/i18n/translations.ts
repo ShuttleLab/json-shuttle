@@ -91,7 +91,7 @@ export const messages = {
         "关于页内容将在此处展示（服务介绍、安全特性、使用场景、支持我们、联系方式等）。",
       intro: {
         title: "服务介绍",
-        body: "JSON Shuttle 是一款在浏览器本地运行的 JSON 工具，提供校验、格式化、修补与转义功能。无需上传数据到服务器，所有处理均在您的设备上完成，兼顾效率与隐私。",
+        body: "JSON Shuttle 是一款在浏览器本地运行的 JSON 工具，提供校验、格式化、修补、转义与排序功能。无需上传数据到服务器，所有处理均在您的设备上完成，兼顾效率与隐私。",
       },
       security: {
         title: "安全特性",
@@ -135,6 +135,7 @@ export const messages = {
       otherTools: "ShuttleLab 旗下其他产品",
       tools: "工具",
       toolFormat: "JSON 格式化",
+      toolSort: "JSON 排序",
     },
     common: {
       appName: "ShuttleLab",
@@ -233,7 +234,7 @@ export const messages = {
         "About page content will go here (service intro, security, use cases, support, contact).",
       intro: {
         title: "Service Introduction",
-        body: "JSON Shuttle is a browser-based JSON tool that validates, formats, repairs, and escapes JSON. All processing runs locally on your device—no data is sent to any server—so you get both speed and privacy.",
+        body: "JSON Shuttle is a browser-based JSON tool that validates, formats, repairs, escapes, and sorts JSON. All processing runs locally on your device—no data is sent to any server—so you get both speed and privacy.",
       },
       security: {
         title: "Security & Privacy",
@@ -277,6 +278,7 @@ export const messages = {
       otherTools: "Other tools by ShuttleLab",
       tools: "Tools",
       toolFormat: "JSON Formatter",
+      toolSort: "JSON Sort",
     },
     common: {
       appName: "ShuttleLab",

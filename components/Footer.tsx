@@ -31,6 +31,7 @@ const SIBLING_SITES: { name: string; host: string; featured?: boolean }[] = [
 
 const TOOL_PAGES: { href: string; labelKey: string }[] = [
   { href: "/tools/format", labelKey: "toolFormat" },
+  { href: "/tools/sort", labelKey: "toolSort" },
 ];
 
 export default function Footer() {

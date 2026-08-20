@@ -53,6 +53,16 @@ export const HOWTOS: HowTo[] = [
       { zh: "复制结果", en: "Copy the result" },
     ],
   },
+  {
+    id: "sort",
+    name: { zh: "如何给 JSON 排序", en: "How to sort JSON keys" },
+    steps: [
+      { zh: "粘贴 JSON", en: "Paste your JSON" },
+      { zh: "点击「升序」或「降序」", en: "Click 'Ascending' or 'Descending'" },
+      { zh: "工具会递归地按 key 重排所有嵌套对象", en: "Nested objects are sorted recursively by key" },
+      { zh: "复制或一键应用排序结果", en: "Copy the result, or apply it back to the input" },
+    ],
+  },
 ];
 
 export const FAQS: FaqItem[] = [
@@ -87,6 +97,10 @@ export const FAQS: FaqItem[] = [
   {
     q: { zh: "JSON Shuttle 是开源的吗？", en: "Is JSON Shuttle open source?" },
     a: { zh: "核心校验与修补逻辑开源。如需访问代码仓库请联系 support@shuttlelab.org。", en: "The validation and repair logic is open. Contact support@shuttlelab.org for repo access." },
+  },
+  {
+    q: { zh: "JSON Shuttle 支持给 JSON 排序吗？", en: "Does JSON Shuttle support sorting JSON keys?" },
+    a: { zh: "支持。可以按 key 名称升序或降序重排 JSON 对象，递归处理嵌套对象；数组顺序保持不变，因为数组的顺序通常有意义。", en: "Yes. You can reorder a JSON object's keys ascending or descending by name, recursively through nested objects. Array order is left untouched, since the sequence of array elements is often meaningful." },
   },
 ];
 

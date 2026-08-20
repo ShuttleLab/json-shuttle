@@ -1,7 +1,7 @@
 "use client";
 
 import { useI18n } from "@/lib/i18n";
-import { JsonValidator, JsonRepair, JsonEscape } from "@/components";
+import { JsonValidator, JsonEscape, JsonRepair, JsonSort } from "@/components";
 
 export default function Home() {
   const { t } = useI18n();
@@ -21,6 +21,7 @@ export default function Home() {
         <JsonValidator />
         <JsonEscape />
         <JsonRepair />
+        <JsonSort />
       </div>
     </div>
   );

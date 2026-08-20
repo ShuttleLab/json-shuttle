@@ -9,4 +9,5 @@ export { default as LanguageSwitcher } from "./LanguageSwitcher";
 export { default as JsonValidator } from "./JsonValidator";
 export { default as JsonRepair } from "./JsonRepair";
 export { default as JsonEscape } from "./JsonEscape";
+export { default as JsonSort } from "./JsonSort";
 export { AboutContent } from "./AboutContent";

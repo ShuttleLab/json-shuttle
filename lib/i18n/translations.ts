@@ -18,6 +18,14 @@ export const messages = {
       sectionDesc:
         "此处将放置 JSON 工具（校验、格式化、修补、转义等）的主界面与操作区域。",
     },
+    jsonWorkbench: {
+      title: "JSON 校验",
+      placeholder: "粘贴或输入 JSON 文本（转义 / 去除转义可输入任意文本）…",
+      apply: "一键应用",
+      ariaLabelApply: "将结果应用到输入框",
+      escapeResult: "转义结果",
+      unescapeResult: "去除转义结果",
+    },
     jsonValidator: {
       title: "JSON 校验",
       placeholder: "粘贴或输入 JSON 文本…",
@@ -160,6 +168,14 @@ export const messages = {
       sectionTitle: "Main content",
       sectionDesc:
         "The main JSON tools (validate, format, fix, escape) will live here.",
+    },
+    jsonWorkbench: {
+      title: "JSON Validator",
+      placeholder: "Paste or type JSON here (any text works for escape / unescape)…",
+      apply: "Apply",
+      ariaLabelApply: "Apply result to input",
+      escapeResult: "Escaped result",
+      unescapeResult: "Unescaped result",
     },
     jsonValidator: {
       title: "JSON Validator",

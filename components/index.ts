@@ -6,6 +6,7 @@
 export { default as Header } from "./Header";
 export { default as Footer } from "./Footer";
 export { default as LanguageSwitcher } from "./LanguageSwitcher";
+export { default as JsonWorkbench } from "./JsonWorkbench";
 export { default as JsonValidator } from "./JsonValidator";
 export { default as JsonRepair } from "./JsonRepair";
 export { default as JsonEscape } from "./JsonEscape";

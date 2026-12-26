@@ -4,7 +4,7 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "JSON Shuttle - JSON 格式化与校验工具",
+    name: "JSON Shuttle — JSON Formatter, Validator & Repair Tool",
     short_name: "JSON Shuttle",
     description: "Format, validate, fix and escape JSON — fast, safe, privacy-first",
     start_url: "/",

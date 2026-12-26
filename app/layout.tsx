@@ -39,8 +39,9 @@ const structuredData = {
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://json.shuttlelab.org"),
-  title: "JSON Shuttle - JSON 格式化与校验工具",
-  description: "JSON 格式化、校验、修补与转义，快速、安全、隐私优先 | Format, validate, fix and escape JSON — fast, safe, privacy-first.",
+  title: "JSON Shuttle — JSON Formatter, Validator & Repair Tool",
+  description:
+    "Format, validate, repair and escape JSON in your browser — fast, safe and privacy-first. Free, no signup, and your data never leaves your device.",
   alternates: {
     canonical: "/",
   },
@@ -48,17 +49,19 @@ export const metadata: Metadata = {
   //   google: "<paste-google-search-console-verification-code-here>",
   // },
   openGraph: {
-    title: "JSON Shuttle",
-    description: "JSON 格式化、校验、修补与转义 | Format, validate, fix and escape JSON",
+    title: "JSON Shuttle — JSON Formatter, Validator & Repair Tool",
+    description:
+      "Format, validate, repair and escape JSON in your browser — fast, safe and privacy-first.",
     siteName: "JSON Shuttle",
     type: "website",
-    locale: "zh_CN",
-    alternateLocale: ["en_US"],
+    locale: "en_US",
+    alternateLocale: ["zh_CN"],
   },
   twitter: {
     card: "summary_large_image",
-    title: "JSON Shuttle",
-    description: "JSON 格式化、校验、修补与转义 | Format, validate, fix and escape JSON",
+    title: "JSON Shuttle — JSON Formatter, Validator & Repair Tool",
+    description:
+      "Format, validate, repair and escape JSON in your browser — fast, safe and privacy-first.",
   },
 };
 

@@ -4,7 +4,7 @@ import { AboutFaq } from "@/components/AboutFaq";
 import { aboutFaqData } from "@/components/AboutFaqData";
 
 export const metadata: Metadata = {
-  title: "About JSON Shuttle | 关于 JSON Shuttle",
+  title: "About JSON Shuttle",
   description:
     "JSON Shuttle is a free, browser-based JSON validator, formatter and repair tool. Learn how it works, common use cases, and answers to frequent questions.",
   alternates: { canonical: "/about" },
